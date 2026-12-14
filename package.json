@@ -1,0 +1,25 @@
+{
+  "name": "apick-realty-agency-leads",
+  "version": "1.0.0",
+  "description": "부동산 업종 사업체 리드 — 부동산 중개·관리 관련 사업체를 지역별로 모아 영업 리스트를 만듭니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "realty-agency-leads": "bin/realty-agency-leads.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/realty-agency-leads.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "lead",
+    "business"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
